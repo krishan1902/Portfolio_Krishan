@@ -1,0 +1,103 @@
+---
+import Layout from "../layouts/MainLayout.astro";
+import "../styles/experience.css";
+
+const education = [
+  { 
+    title: "Primary School",
+    duration: "2013 – 2017",
+    location: "Volksschule Markt - Bischofshofen",
+    desc: "Completed basic school education and development of general social skills."
+  },
+  {
+    title: "Secondary School",
+    duration: "2017 – 2021",
+    location: "NMS Mooshammer - Bischofshofen",
+    desc: "Learned foundational knowledge in various subjects, thinking and teamwork skills."
+  },
+  {
+    title: "Higher Technical College IT",
+    duration: "2021 – current",
+    location: "HTL Pongau - St. Johann im Pongau",
+    desc: "Learning the basics of computer science, programming, and IT systems. Deepened by working on projects and internships."
+  },
+];
+
+const work = [
+  {
+    title: "Internship EKO",
+    duration: "July - August 2022",
+    location: "EKO-Elektrotechnik - Bischofshofen",
+    desc: "Learned basics of electrical work."
+  },
+  {
+    title: "Internship EKO",
+    duration: "July - August 2023",
+    location: "EKO-Elektrotechnik - Bischofshofen",
+    desc: "Deepened knowledge in electrical work with second intern."
+  },
+  {
+    title: "Internship CadStar",
+    duration: "July - August 2024",
+    location: "CadStar - Bischofshofen",
+    desc: "Learned the basics of C++ and Qt."
+  },
+  {
+    title: "Internship Porsche",
+    duration: "July - August 2025",
+    location: "Porsche Holding - Salzburg",
+    desc: "Deepened C++ and gathered knowledge working in a big project."
+  },
+];
+
+---
+
+<Layout title="Experience">
+  <section style="max-width: 1200px; margin: 0 auto; padding: 2rem 1rem;">
+    <h1 style="font-size: 2rem; font-weight: 700; margin-bottom: 2rem;">My Experience</h1>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;">
+
+      <!-- Education -->
+      <div>
+        <h2 style="font-size: 1.4rem; margin-bottom: 1rem; color: var(--accent);">Education</h2>
+
+        <div class="simple-timeline">
+          {education.map(item => (
+            <div class="simple-item">
+              <div class="simple-dot"></div>
+              <div class="simple-content">
+                <h2>{item.title}</h2>
+                <br/>
+                <span class="simple-years">⏳ {item.duration}</span>
+                <h3>📍 {item.location}</h3>
+                <p>💡{item.desc}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <!-- Work -->
+      <div>
+        <h2 style="font-size: 1.4rem; margin-bottom: 1rem; color: var(--accent);">Work Experience</h2>
+
+        <div class="simple-timeline">
+          {work.map(item => (
+            <div class="simple-item">
+              <div class="simple-dot"></div>
+              <div class="simple-content">
+                <h2>{item.title}</h2>
+                <br/>
+                <span class="simple-years">⏳ {item.duration}</span>
+                <h3>📍 {item.location}</h3>
+                <p>💡{item.desc}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+    </div>
+  </section>
+</Layout>

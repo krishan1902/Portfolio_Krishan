@@ -1,0 +1,65 @@
+---
+import Layout from "../layouts/MainLayout.astro";
+import ProjectCard from "../components/ProjectCard.jsx";
+
+const username = "krishan1902";
+const featuredOnly: string[] = [];
+
+const headers: Record<string, string> = {
+  "Accept": "application/vnd.github+json",
+  "X-GitHub-Api-Version": "2022-11-28",
+};
+if (import.meta.env.GITHUB_TOKEN) {
+  headers["Authorization"] = `Bearer ${import.meta.env.GITHUB_TOKEN}`;
+}
+
+const res = await fetch(
+  `https://api.github.com/users/${username}/repos?sort=updated&per_page=100`,
+  { headers }
+);
+
+if (!res.ok) {
+  console.error("GitHub API Fehler:", res.status, await res.text());
+}
+
+const repos = res.ok ? await res.json() : [];
+
+let list = repos
+  .filter((r: any) => !r.fork)
+  .filter((r: any) => (featuredOnly.length ? featuredOnly.includes(r.name) : true))
+  .map((r: any) => {
+    const ogImage = `https://opengraph.githubassets.com/1/${username}/${r.name}`;
+    const fallback = "/images/fallback.png";
+    return {
+      title: r.name,
+      desc: r.description ?? "No description.",
+      image: ogImage,
+      fallback,
+      repo: r.html_url,
+      tags: [r.language].filter(Boolean),
+      stars: r.stargazers_count,
+      updated: r.updated_at,
+    };
+  })
+  .sort((a: any, b: any) => {
+    const af = featuredOnly.indexOf(a.title);
+    const bf = featuredOnly.indexOf(b.title);
+    if (af !== -1 || bf !== -1) return (af === -1 ? 9999 : af) - (bf === -1 ? 9999 : bf);
+    return new Date(b.updated).getTime() - new Date(a.updated).getTime();
+  });
+
+const TOP_N = 12;
+list = list.slice(0, TOP_N);
+---
+
+<Layout title="Projects">
+  <h2 style="font-size: 1.75rem; font-weight: 700; margin-bottom: 1rem;">My Work on GitHub!</h2>
+
+  {list.length === 0 ? (
+    <p style="color: #888;">No repos found. Maybe you reached the API-Call limit.</p>
+  ) : (
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1.5rem;">
+      {list.map((p) => <ProjectCard {...p} />)}
+    </div>
+  )}
+</Layout>

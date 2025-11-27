@@ -1,0 +1,59 @@
+---
+import Layout from "../layouts/MainLayout.astro";
+import "../styles/skills.css";
+
+const sections = [
+  {
+    title: "Programming Languages",
+    icons: ["/images/tools/C.svg", "/images/tools/CPP.svg", "/images/tools/CSharp.svg", "/images/tools/Java.svg", "/images/tools/Python.svg"],
+  },
+  {
+    title: "Frontend Development",
+    icons: ["/images/tools/HTML.svg", "/images/tools/CSS.svg", "/images/tools/JS.svg", "/images/tools/TypeScript.svg", "/images/tools/Bootstrap.svg", "/images/tools/Angular.svg", "/images/tools/React.svg"],
+  },
+  {
+    title: "Frameworks",
+    icons: ["/images/tools/Django.svg", "/images/tools/NestJS.svg", "/images/tools/Spring.svg"],
+  },
+  {
+    title: "Tools",
+    icons: ["/images/tools/Anaconda.svg", "/images/tools/DataGrip.svg", "/images/tools/Docker.svg", "/images/tools/Figma.svg", "/images/tools/Gimp.svg", "/images/tools/Github.svg", "/images/tools/Grafana.svg"],
+  },
+  {
+    title: "IDEs",
+    icons: ["/images/tools/IntelliJ.svg", "/images/tools/JetBrains.svg", "/images/tools/Jupyter.svg", "/images/tools/PyCharm.svg", "/images/tools/VSCommunity.svg", "/images/tools/VSCode.svg", "/images/tools/Webstorm.svg"],
+  },
+  {
+    title: "Databases",
+    icons: ["/images/tools/MongoDB.svg", "/images/tools/MySQL.svg", "/images/tools/PostgreSQL.svg", "/images/tools/SQLite.svg"],
+  },
+  {
+    title: "Other Tools & Tech",
+    icons: ["/images/tools/Putty.svg", "/images/tools/SAP.svg", "/images/tools/OpenSuse.svg", "/images/tools/Qt.svg", "/images/tools/RaspberryPi.svg", "/images/tools/LinkedIn.svg", "/images/tools/NodeJS.svg", "/images/tools/NPM.svg"],
+  },
+];
+---
+
+<Layout title="Tech Stack">
+  <h1 style="font-size: 2rem; font-weight: 700; margin-bottom: 2rem;">
+    My Tech Stack
+  </h1>
+
+  <div class="techstack-grid">
+
+    {sections.map((section) => (
+      <div class="techstack-card">
+        <h2 class="techstack-card-title">{section.title}</h2>
+
+        <div class="techstack-icon-grid">
+          {section.icons.map((icon) => (
+            <img src={icon} alt="Icon" class="techstack-icon" />
+          ))}
+        </div>
+      </div>
+    ))}
+
+  </div>
+</div>
+</Layout>
+

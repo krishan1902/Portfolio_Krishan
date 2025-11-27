@@ -1,11 +1,63 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Layout from "../layouts/MainLayout.astro";
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Home">
+  <section style="min-height: 60vh; display: flex; align-items: center; justify-content: center; padding: 2rem;">
+    <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; max-width: 1200px; width: 100%; gap: 2rem;">
+      
+      <!-- left area -->
+      <div style="flex: 1 1 350px; color: var(--secondary);">
+        <h1 style="font-size: 3rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--accent);">Raj Krishan</h1>
+        <h2 style="font-size: 1.5rem; font-weight: 500; margin-bottom: 2rem; color: #aaa;">Software Engineer</h2>
+
+        <p style="font-size: 1.5rem; margin-bottom: 0.5rem;">📍 Salzburg, Austria</p>
+        <p style="font-size: 1.5rem; margin-bottom: 0.5rem;">📧 <a href="mailto:krishan@gmx.at" style="color: var(--primary); text-decoration: underline;">krishan@gmx.at</a></p>
+        <p style="font-size: 1.5rem; margin-bottom: 0.5rem;">💻 <a href="https://www.github.com/Krishan1902" target="_blank" style="color: var(--primary); text-decoration: underline;">GitHub</a></p>
+        <p style="font-size: 1.5rem; margin-bottom: 0.5rem;">🕸️ <a href="https://www.linkedin.com/in/raj-krishan-a2b9b0340/" target="_blank" style="color: var(--primary); text-decoration: underline;">LinkedIn</a></p>
+
+        <br/>
+
+        <a href="experience" class="fancy-btn">Experience
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-arrow-up-right h-4 w-4">
+            <path d="M7 7h10v10"></path>
+            <path d="M7 17 17 7"></path>
+          </svg>
+        </a>
+
+        <a href="projects" class="fancy-btn">Projects
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-arrow-up-right h-4 w-4">
+            <path d="M7 7h10v10"></path>
+            <path d="M7 17 17 7"></path>
+          </svg>
+        </a>
+
+        <a href="achievements" class="fancy-btn">Achievements
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-arrow-up-right h-4 w-4">
+            <path d="M7 7h10v10"></path>
+            <path d="M7 17 17 7"></path>
+          </svg>
+        </a>
+      </div>
+      
+      <!-- right area -->
+      <div style="flex: 1 1 150px; display: flex; justify-content: center; align-items: center;">
+        <img src="/images/Krishan_5INF.jpg" alt="Raj Krishan" style="width: 300px; height: 300px; border-radius: 50%; border: 4px solid var(--primary); object-fit: cover; box-shadow: 0 4px 12px rgba(0,0,0,0.5);" />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Quote area -->
+  <section style="margin: auto; max-width: 800px; padding: 2rem; background: var(--card-bg); border-left: 4px solid var(--primary); border-radius: 0.75rem; box-shadow: 0 4px 10px rgba(0,0,0,0.5); text-align: center;">
+    <p style="font-size: 1.5rem; font-style: italic; color: var(--secondary); line-height: 1.6;">
+      "The only way to do great work is to love what you do." – Steve Jobs
+    </p>
+  </section>
 </Layout>

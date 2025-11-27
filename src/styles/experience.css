@@ -1,0 +1,42 @@
+.simple-timeline {
+  position: relative;
+  padding-left: 1.5rem;
+  border-left: 3px solid var(--primary);
+}
+
+.simple-item {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.simple-dot {
+  position: absolute;
+  left: -0.75rem;
+  top: 25px;
+  width: 0.9rem;
+  height: 0.9rem;
+  background: var(--bg);
+  border: 3px solid var(--primary);
+  border-radius: 50%;
+}
+
+.simple-content {
+  background: var(--card-bg);
+  padding: 1rem 1.2rem;
+  border-radius: 0.7rem;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.4);
+}
+
+.simple-years {
+  font-size: 1rem;
+  color: var(--primary);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.simple-content h3, .simple-content h2 {
+  margin-bottom: 0.3rem;
+  font-size: 1.15rem;
+  color: var(--secondary);
+}

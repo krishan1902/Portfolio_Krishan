@@ -1,0 +1,39 @@
+.modern-card {
+  position: relative;
+  border: 1px solid rgba(255,255,255,0.05);
+  backdrop-filter: blur(8px);
+  background: linear-gradient(135deg, rgba(40,40,60,0.8), rgba(30,30,45,0.9));
+  padding: 1.5rem 1rem 1.5rem 1rem;
+}
+
+.card-header {
+  margin-bottom: 1rem;
+  padding-right: 3.5rem;
+}
+
+.card-header h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.badge-tag,
+.cert-tag {
+  position: absolute;
+  top: 1.5rem;
+  right: 1rem;
+  background: var(--primary);
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.5rem;
+  font-size: 0.75rem;
+  color: #fff;
+  font-weight: 600;
+} 
+
+.section-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 2.5rem 0 1.2rem;
+  color: var(--accent);
+}

@@ -1,0 +1,67 @@
+.about-hero {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  padding: 1.5rem;
+  border-radius: 1rem;
+}
+
+.about-hero-left,
+.about-hero-right {
+  flex: 1 1 0;
+}
+
+.about-photo {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--primary);
+  margin-bottom: 1rem;
+}
+
+.about-name {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--secondary);
+}
+
+.about-role {
+  color: #bbb;
+  margin-bottom: 0.5rem;
+}
+
+.about-intro {
+  color: #ddd;
+  margin-top: 0.5rem;
+  line-height: 1.5;
+}
+
+.about-list {
+  list-style: none;
+  padding-left: 0;
+  color: #ddd;
+}
+
+.about-list li {
+  margin-bottom: 0.5rem;
+}
+
+.about-section h2 {
+  margin-bottom: 1rem;
+  color: var(--secondary);
+}
+
+.about-values {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.about-value-box {
+  background: rgba(255,255,255,0.03);
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  color: var(--secondary);
+}

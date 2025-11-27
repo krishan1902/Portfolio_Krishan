@@ -1,0 +1,25 @@
+---
+const { children, title } = Astro.props;
+import Navbar from '../components/Navbar.jsx';
+import Footer from '../components/Footer.jsx';
+import '../styles/global.css';
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title ? `${title} | Portfolio` : "Portfolio"}</title>
+    <link rel="icon" href="/icon.jpg" />
+    <link rel="stylesheet" href="/styles/global.css" />
+  </head>
+  <body style="margin:0; font-family: var(--font-sans); background-color: var(--bg); color: var(--text-color);">
+    <Navbar />
+    <main class="container" style="max-width: 1200px; margin: 0 auto; padding: 2rem;">
+      <slot />
+    </main>
+
+    <Footer />
+  </body>
+</html>
+

@@ -1,0 +1,68 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import "../styles/about.css";
+---
+
+<MainLayout title="About Me">
+
+  <section class="about-hero card">
+    <div class="about-hero-left">
+      <img 
+        src="/images/Krishan.JPG" 
+        alt="Raj Krishan" 
+        class="about-photo"
+      />
+
+      <h1 class="about-name">Raj Krishan</h1>
+      <p class="about-role">Software Engineer</p>
+
+      <p class="about-intro">
+        I enjoy building modern web applications, structuring complex problems efficiently, 
+        and creating technical solutions that are reliable and cleanly implemented.
+      </p>
+    </div>
+
+    <div class="about-hero-right">
+      <h2 style="color: var(--accent);">Contact Me!</h2>
+      <ul class="about-list">
+        
+        <li>📍 Salzburg, Austria</li>
+        <li>📧 <a href="mailto:krishan@gmx.at" style="color: var(--primary); text-decoration: underline;">krishan@gmx.at</a></li>
+        <li>💻 <a href="https://www.github.com/Krishan1902" target="_blank" style="color: var(--primary); text-decoration: underline;">Visit Me on Github.</a></li>
+        <li>🕸️ <a href="https://www.linkedin.com/in/raj-krishan-a2b9b0340/" target="_blank" style="color: var(--primary); text-decoration: underline;">Connect on LinkedIn</a></li>
+      </ul>
+      <br/>
+      <h2>Something about me</h2>
+     <br/> 
+      <p>
+        I value structure, efficiency, and precision — both in development and everyday life.
+        I work focused, solution-oriented, and prefer clear and direct communication.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- Values -->
+  <section class="card about-section">
+    <h2>What Defines Me</h2>
+    <div class="about-values">
+      <div class="about-value-box">Honesty</div>
+      <div class="about-value-box">Fast learner</div>
+      <div class="about-value-box">Teamplayer</div>
+      <div class="about-value-box">Open for critism</div>
+      <div class="about-value-box">Punctual</div>
+    </div>
+  </section>
+
+  <!-- Hobbies -->
+  <section class="card about-section">
+    <h2>My Hobbies</h2>
+    <ul class="about-list">
+      <li>🚗 Cars – engineering, maintenance, performance</li>
+      <li>🔧 Handcrafting – repairing, building, workshop work, working with heavy duty equipment</li>
+      <li>💻 Programming – personal projects & experiments</li>
+      <li>🎧 Music – focus & workflow</li>
+    </ul>
+  </section>
+
+</MainLayout>

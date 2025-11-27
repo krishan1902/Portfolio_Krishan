@@ -1,0 +1,77 @@
+---
+import Layout from "../layouts/MainLayout.astro";
+import "../styles/achievement.css";
+
+const badges = [
+  {
+    title: "Intro to Cybersecurity - Badge",
+    file: "https://www.credly.com/badges/ea14b74e-8cf3-4c30-a1d2-0189a3fc8d8b/public_url",
+    desc: "Cisco Introduction to Cybersecurity.",
+  },
+  {
+    title: "Intro to IoT - Badge",
+    file: "https://www.credly.com/earner/earned/badge/7e69342c-82aa-40f4-bc1a-fdcb8c8ba27a",
+    desc: "Cisco Introduction to the Internet of Things.",
+  },
+  {
+    title: "SAP - Basic Tasks",
+    file: "https://validation.bizconsult.at/val/exm?q=48341&p=QnxDJ8uBSv2aAcFgRojA_pPq6juZESGm53ZirzwhNwE",
+    desc: "Basic SAP task certification.",
+  },
+];
+
+const certifications = [
+  { title: "Anti Corruption", file: "/certificates/00_AntiCorruption.pdf", desc: "E-learning done at Porsche." },
+  { title: "Code of Conduct", file: "/certificates/01_CodeOfConduct.pdf", desc: "E-learning done at Porsche." },
+  { title: "Work Safety", file: "/certificates/02_WorkSafety.pdf", desc: "E-learning done at Porsche." },
+  { title: "Basics of Data Privacy", file: "/certificates/03_Basics_DataPrivacy.pdf", desc: "E-learning done at Porsche." },
+  { title: "Basics of IT Security", file: "/certificates/04_Basics_ITSecurity.pdf", desc: "E-learning done at Porsche." },
+  { title: "Basics of Projectmanagement", file: "/certificates/05_PM_Starterkit.pdf", desc: "E-learning done at Porsche." },
+  { title: "Online Retail Investigation Hack Game", file: "/certificates/06_HackGame.pdf", desc: "Completed in HTL Pongau (NSCS)." },
+];
+---
+
+<Layout title="Achievements">
+  <section class="page-header">
+    <h1>Achievements & Certifications</h1>
+    <p>My collection of badges, courses, and completed training.</p>
+  </section>
+
+  <!-- Badges -->
+  <h2 class="section-title">Badges</h2>
+  <div class="card-grid">
+    {badges.map((b) => (
+      <div class="card modern-card">
+        <div class="card-header">
+          <h3>{b.title}</h3>
+          <span class="badge-tag">Badge</span>
+        </div>
+
+        <p>{b.desc}</p>
+        <br/>
+        <a href={b.file} target="_blank" style="color: lightgrey;">
+          View Badge →
+        </a>
+      </div>
+    ))}
+  </div>
+
+  <!-- Certificates -->
+  <h2 class="section-title">Certificates</h2>
+  <div class="card-grid">
+    {certifications.map((c) => (
+      <div class="card modern-card">
+        <div class="card-header">
+          <h3>{c.title}</h3>
+          <span class="cert-tag">Certificate</span>
+        </div>
+
+        <p>{c.desc}</p>
+        <br/>
+        <a href={c.file} target="_blank" style="color: lightgrey;">
+          View Certificate →
+        </a>
+      </div>
+    ))}
+  </div>
+</Layout>
