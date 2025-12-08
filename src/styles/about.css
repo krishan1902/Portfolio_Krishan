@@ -6,9 +6,25 @@
   border-radius: 1rem;
 }
 
+@media (max-width: 768px) {
+  .about-hero {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1rem;
+  }
+}
+
 .about-hero-left,
 .about-hero-right {
   flex: 1 1 0;
+}
+
+@media (max-width: 768px) {
+  .about-hero-left,
+  .about-hero-right {
+    flex: 1 1 100%;
+    text-align: center;
+  }
 }
 
 .about-photo {
@@ -20,10 +36,24 @@
   margin-bottom: 1rem;
 }
 
+@media (max-width: 768px) {
+  .about-photo {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 1rem;
+  }
+}
+
 .about-name {
   font-size: 1.6rem;
   font-weight: 700;
   color: var(--secondary);
+}
+
+@media (max-width: 768px) {
+  .about-name {
+    font-size: 1.4rem;
+  }
 }
 
 .about-role {
@@ -59,6 +89,12 @@
   margin-bottom: 0.5rem;
 }
 
+@media (max-width: 768px) {
+  .about-list li {
+    font-size: 0.95rem;
+  }
+}
+
 .about-section h2 {
   margin-bottom: 1rem;
   color: var(--secondary);
@@ -68,6 +104,7 @@
   display: flex;
   gap: 1rem;
   flex-wrap: wrap;
+  justify-content: center;
 }
 
 .about-value-box {
@@ -77,6 +114,13 @@
   font-weight: 600;
   color: var(--secondary);
   transition: background 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .about-value-box {
+    padding: 0.6rem 0.8rem;
+    font-size: 0.9rem;
+  }
 }
 
 [data-theme="light"] .about-value-box {

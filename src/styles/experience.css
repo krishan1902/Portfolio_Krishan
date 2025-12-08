@@ -4,9 +4,22 @@
   border-left: 3px solid var(--primary);
 }
 
+@media (max-width: 768px) {
+  .simple-timeline {
+    padding-left: 1rem;
+    border-left: 2px solid var(--primary);
+  }
+}
+
 .simple-item {
   position: relative;
   margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .simple-item {
+    margin-bottom: 1.5rem;
+  }
 }
 
 .simple-dot {
@@ -20,11 +33,26 @@
   border-radius: 50%;
 }
 
+@media (max-width: 768px) {
+  .simple-dot {
+    left: -0.55rem;
+    width: 0.7rem;
+    height: 0.7rem;
+    border: 2px solid var(--primary);
+  }
+}
+
 .simple-content {
   background: var(--card-bg);
   padding: 1rem 1.2rem;
   border-radius: 0.7rem;
   box-shadow: 0 3px 6px rgba(0,0,0,0.4);
+}
+
+@media (max-width: 768px) {
+  .simple-content {
+    padding: 0.8rem 1rem;
+  }
 }
 
 .simple-years {
@@ -35,8 +63,24 @@
   margin-bottom: 0.2rem;
 }
 
+@media (max-width: 768px) {
+  .simple-years {
+    font-size: 0.9rem;
+  }
+}
+
 .simple-content h3, .simple-content h2 {
   margin-bottom: 0.3rem;
   font-size: 1.15rem;
   color: var(--secondary);
+}
+
+@media (max-width: 768px) {
+  .simple-content h3, .simple-content h2 {
+    font-size: 1rem;
+  }
+  
+  .simple-content p {
+    font-size: 0.9rem;
+  }
 }

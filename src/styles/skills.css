@@ -7,6 +7,13 @@
   justify-items: center;
 }
 
+@media (max-width: 768px) {
+  .techstack-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
 .techstack-card {
   background-color: var(--card-bg);
   border-radius: 1rem;
@@ -19,6 +26,13 @@
   flex-direction: column;
   align-items: center;
   text-align: center;
+}
+
+@media (max-width: 768px) {
+  .techstack-card {
+    max-width: 100%;
+    padding: 1rem;
+  }
 }
 
 .techstack-card:hover {
@@ -34,12 +48,25 @@
   margin-bottom: 1rem;
 }
 
+@media (max-width: 768px) {
+  .techstack-card-title {
+    font-size: 1.1rem;
+  }
+}
+
 .techstack-icon-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(48px, 1fr));
   gap: 0.5rem;
   align-items: center;
   width: 100%;
+}
+
+@media (max-width: 480px) {
+  .techstack-icon-grid {
+    grid-template-columns: repeat(auto-fit, minmax(40px, 1fr));
+    gap: 0.4rem;
+  }
 }
 
 .techstack-icon {
@@ -49,6 +76,13 @@
   opacity: 0.95;
   transition: transform 0.15s, opacity 0.15s;
   margin: 0 auto;
+}
+
+@media (max-width: 480px) {
+  .techstack-icon {
+    width: 40px;
+    height: 40px;
+  }
 }
 
 .techstack-icon:hover {

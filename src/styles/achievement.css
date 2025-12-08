@@ -7,6 +7,12 @@
   transition: background 0.3s ease;
 }
 
+@media (max-width: 768px) {
+  .modern-card {
+    padding: 1rem;
+  }
+}
+
 [data-theme="light"] .modern-card {
   background: linear-gradient(135deg, rgba(255,255,255,0.9), rgba(248,250,252,0.95));
   border: 1px solid rgba(0,0,0,0.08);
@@ -24,6 +30,12 @@
   line-height: 1.2;
 }
 
+@media (max-width: 768px) {
+  .card-header h3 {
+    font-size: 1.1rem;
+  }
+}
+
 .badge-tag,
 .cert-tag {
   position: absolute;
@@ -35,11 +47,53 @@
   font-size: 0.75rem;
   color: #fff;
   font-weight: 600;
-} 
+}
+
+@media (max-width: 768px) {
+  .badge-tag,
+  .cert-tag {
+    font-size: 0.65rem;
+    padding: 0.15rem 0.4rem;
+  }
+}
 
 .section-title {
   font-size: 1.8rem;
   font-weight: 700;
   margin: 2.5rem 0 1.2rem;
   color: var(--accent);
-} 
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.5rem;
+    margin: 2rem 0 1rem;
+  }
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+.page-header {
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .page-header h1 {
+    font-size: 1.75rem;
+  }
+  
+  .page-header p {
+    font-size: 0.95rem;
+  }
+}

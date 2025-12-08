@@ -56,7 +56,7 @@ list = list.slice(0, TOP_N);
   <h2 style="font-size: 1.75rem; font-weight: 700; margin-bottom: 1rem;">My Work on GitHub!</h2>
 
   {list.length === 0 ? (
-    <p style="color: #888;">No repos found. Maybe you reached the API-Call limit.</p>
+    <p style="color: darkgrey;">No repos found. Maybe you reached the API-Call limit.</p>
   ) : (
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1.5rem;">
       {list.map((p) => <ProjectCard {...p} />)}
