@@ -9,6 +9,16 @@
   --font-sans: 'Inter', sans-serif;
 }
 
+[data-theme="light"] {
+  --primary: #2563EB;
+  --secondary: #1E293B;
+  --accent: #F59E0B;
+  --bg: #F8FAFC;
+  --card-bg: #FFFFFF;
+  --text-color: #334155;
+  --border-color: #E2E8F0;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -19,6 +29,7 @@ body {
   font-family: var(--font-sans);
   background-color: var(--bg);
   color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .container {
@@ -34,6 +45,11 @@ nav {
   position: sticky;
   top: 0;
   z-index: 100;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+[data-theme="light"] nav {
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
 }
 
 nav .nav-container {
@@ -62,12 +78,21 @@ nav a:hover {
   box-shadow: 0 4px 6px rgba(0,0,0,0.5);
   padding: 1.5rem;
   margin-bottom: 2rem;
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.3s ease;
+}
+
+[data-theme="light"] .card {
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  border: 1px solid var(--border-color);
 }
 
 .card:hover {
   transform: translateY(-4px);
   box-shadow: 0 6px 12px rgba(0,0,0,0.7);
+}
+
+[data-theme="light"] .card:hover {
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
 }
 
 .flex {
@@ -101,10 +126,46 @@ h1, h2, h3 {
   text-decoration: none;
   border: 1px solid rgba(255,255,255,0.04);
   margin-right: 0.5rem;
-  transition: transform 0.12s, box-shadow 0.12s;
+  transition: transform 0.12s, box-shadow 0.12s, background 0.3s ease;
+}
+
+[data-theme="light"] .fancy-btn {
+  background: linear-gradient(90deg, rgba(0,0,0,0.03), rgba(0,0,0,0.02));
+  border: 1px solid rgba(0,0,0,0.08);
 }
 
 .fancy-btn:hover {
   transform: translateY(-3px);
   box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+}
+
+[data-theme="light"] .fancy-btn:hover {
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+  background: transparent;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  width: 40px;
+  height: 40px;
+}
+
+.theme-toggle:hover {
+  background: var(--primary);
+  color: white;
+  transform: rotate(180deg);
+}
+
+.theme-toggle svg {
+  width: 20px;
+  height: 20px;
 }

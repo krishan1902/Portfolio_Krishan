@@ -31,16 +31,28 @@
   margin-bottom: 0.5rem;
 }
 
+[data-theme="light"] .about-role {
+  color: #64748b;
+}
+
 .about-intro {
   color: #ddd;
   margin-top: 0.5rem;
   line-height: 1.5;
 }
 
+[data-theme="light"] .about-intro {
+  color: #475569;
+}
+
 .about-list {
   list-style: none;
   padding-left: 0;
   color: #ddd;
+}
+
+[data-theme="light"] .about-list {
+  color: #475569;
 }
 
 .about-list li {
@@ -64,4 +76,10 @@
   border-radius: 0.5rem;
   font-weight: 600;
   color: var(--secondary);
+  transition: background 0.3s ease;
+}
+
+[data-theme="light"] .about-value-box {
+  background: rgba(0,0,0,0.03);
+  border: 1px solid var(--border-color);
 }
