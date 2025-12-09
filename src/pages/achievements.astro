@@ -1,3 +1,4 @@
+
 ---
 import Layout from "../layouts/MainLayout.astro";
 import "../styles/achievement.css";
@@ -39,39 +40,33 @@ const certifications = [
 
   <!-- Badges -->
   <h2 class="section-title">Badges</h2>
-  <div class="card-grid">
+  <ul class="achievement-list">
     {badges.map((b) => (
-      <div class="card modern-card">
-        <div class="card-header">
+      <li class="achievement-item">
+        <div class="achievement-content">
           <h3>{b.title}</h3>
-          <span class="badge-tag">Badge</span>
+          <p>{b.desc}</p>
+          <a href={b.file} target="_blank" class="achievement-link">
+            View Badge →
+          </a>
         </div>
-
-        <p>{b.desc}</p>
-        <br/>
-        <a href={b.file} target="_blank" style="color:dimgray;">
-          View Badge →
-        </a>
-      </div>
+      </li>
     ))}
-  </div>
+  </ul>
 
   <!-- Certificates -->
   <h2 class="section-title">Certificates</h2>
-  <div class="card-grid">
+  <ul class="achievement-list">
     {certifications.map((c) => (
-      <div class="card modern-card">
-        <div class="card-header">
+      <li class="achievement-item">
+        <div class="achievement-content">
           <h3>{c.title}</h3>
-          <span class="cert-tag">Certificate</span>
+          <p>{c.desc}</p>
+          <a href={c.file} target="_blank" class="achievement-link">
+            View Certificate →
+          </a>
         </div>
-
-        <p>{c.desc}</p>
-        <br/>
-        <a href={c.file} target="_blank" style="color:dimgrey;">
-          View Certificate →
-        </a>
-      </div>
+      </li>
     ))}
-  </div>
+  </ul>
 </Layout>
