@@ -82,6 +82,14 @@ export default function Navbar() {
               Raj Krishan
             </h1>
           </a>
+          
+        </div>
+        <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0.5rem' }}>
+          <a href="/experience" style={{ fontWeight: '600', fontSize: '1.25rem' }}>🧰 Experience</a>
+          <a href="/skills" style={{ fontWeight: '600', fontSize: '1.25rem' }}>⚒️ Skills</a>
+          <a href="/projects" style={{ fontWeight: '600', fontSize: '1.25rem' }}>🚀 Projects</a>
+          <a href="/achievements" style={{ fontWeight: '600', fontSize: '1.25rem' }}>🏆 Achievements</a>
+          <a href="/about" style={{ fontWeight: '600', fontSize: '1.25rem' }}>👤 About Me</a>
           <button 
             onClick={toggleTheme} 
             className="theme-toggle"
@@ -99,13 +107,8 @@ export default function Navbar() {
             )}
           </button>
         </div>
-        <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0.5rem' }}>
-          <a href="/experience" style={{ fontWeight: '600', fontSize: '1.25rem' }}>🧰 Experience</a>
-          <a href="/skills" style={{ fontWeight: '600', fontSize: '1.25rem' }}>⚒️ Skills</a>
-          <a href="/projects" style={{ fontWeight: '600', fontSize: '1.25rem' }}>🚀 Projects</a>
-          <a href="/achievements" style={{ fontWeight: '600', fontSize: '1.25rem' }}>🏆 Achievements</a>
-          <a href="/about" style={{ fontWeight: '600', fontSize: '1.25rem' }}>👤 About Me</a>
-        </div>
+
+        
       </div>
     </nav> 
   );
